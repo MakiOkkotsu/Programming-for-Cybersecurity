@@ -6,7 +6,7 @@ This is where I track my progress, scripts and notes as I work through the *Prog
 
 ## About the path
 
-I'm learning how to use code for defensive (blue team) security work. The path covers four languages: Python, Bash, PowerShell and Go. I start with Python, move on to Bash and PowerShell, and finish with Go. It has nine modules, which HTB estimates at about 22 hours in total.
+I already know Python, and I'm working through this path to apply code to defensive (blue team) security work. The path covers four languages: Python, Bash, PowerShell and Go. I start with Python, move on to Bash and PowerShell, and finish with Go. It has nine modules, which HTB estimates at about 22 hours in total.
 
 ## What I aim to learn
 

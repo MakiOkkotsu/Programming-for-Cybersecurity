@@ -14,19 +14,11 @@ My notes and practical work from the *Introduction to Python* module on HTB Acad
 
 ## What this module is about
 
-I'm learning the basics of Python so I can write my own security scripts.
-
-## What I aim to learn
-
-By the end of this module, I aim to be able to:
-
-- use variables, data types, loops and functions
-- read and write files
-- handle errors in my scripts
+I already knew Python, so I completed this module to refresh the fundamentals and finish this part of the path.
 
 ## Module summary
 
-I started with setting up a Python environment and worked through to object-oriented programming. Along the way I covered conditions and loops, functions, modules and packages, file handling, error handling, debugging, data structures, sorting and classes.
+The module starts with setting up a Python environment and works through to object-oriented programming. Along the way it covers conditions and loops, functions, modules and packages, file handling, error handling, debugging, data structures, sorting and classes.
 
 ## Task 1
 
@@ -270,7 +262,7 @@ class LoginDetector(Detector):           # inheritance
         return "failed login detector"
 ```
 
-## What I learned
+## Key takeaways
 
 - Loops save me from repeating the same work by hand.
 - I can control when a loop stops, not just when it starts.
