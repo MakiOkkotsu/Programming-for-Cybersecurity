@@ -8,9 +8,9 @@ My notes and practical work from the *Introduction to PowerShell* module on HTB 
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| General | Easy | 2h | 495 | I |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| General | Easy | 2h | I |
 
 ## What this module is about
 

@@ -8,9 +8,9 @@ My notes and practical work from the *Python for Blue Team* module on HTB Academ
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| Defensive | Hard | 2h | 680 | I |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| Defensive | Hard | 2h | I |
 
 ## What this module is about
 

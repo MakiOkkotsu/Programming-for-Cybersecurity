@@ -8,9 +8,9 @@ My notes and practical work from the *Advanced Bash Scripting* module on HTB Aca
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| General | Hard | 3h | 960 | I |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| General | Hard | 3h | I |
 
 ## What this module is about
 

@@ -8,9 +8,9 @@ My notes and practical work from the *Go for Cybersecurity* module on HTB Academ
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| Defensive | Medium | 2h | 860 | I |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| Defensive | Medium | 2h | I |
 
 ## What this module is about
 

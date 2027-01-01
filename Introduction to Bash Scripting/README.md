@@ -8,9 +8,9 @@ My notes and practical work from the *Introduction to Bash Scripting (LetsDefend
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| General | Medium | 1h | 180 | 0 |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| General | Medium | 1h | 0 |
 
 ## What this module is about
 

@@ -8,9 +8,9 @@ My notes and practical work from the *Advanced PowerShell for Blue Team* module 
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| Defensive | Hard | 3h | 1240 | I |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| Defensive | Hard | 3h | I |
 
 ## What this module is about
 

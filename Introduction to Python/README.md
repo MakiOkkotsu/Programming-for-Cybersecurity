@@ -8,9 +8,9 @@ My notes and practical work from the *Introduction to Python* module on HTB Acad
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| General | Medium | 3h | 800 | I |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| General | Medium | 3h | I |
 
 ## What this module is about
 

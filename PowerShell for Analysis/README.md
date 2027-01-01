@@ -8,9 +8,9 @@ My notes and practical work from the *PowerShell for Analysis* module on HTB Aca
 
 **Status:** Not started
 
-| Type | Difficulty | Estimated time | XP | Tier |
-|---|---|---|---|---|
-| Defensive | Hard | 3h | 840 | I |
+| Type | Difficulty | Estimated time | Tier |
+|---|---|---|---|
+| Defensive | Hard | 3h | I |
 
 ## What this module is about
 
