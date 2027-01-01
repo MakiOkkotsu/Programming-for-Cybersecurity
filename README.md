@@ -6,13 +6,13 @@ This is where I track my progress, scripts and notes as I work through the *Prog
 
 ## About the path
 
-I already know Python, and I'm working through this path to apply code to defensive (blue team) security work. The path covers four languages: Python, Bash, PowerShell and Go. I start with Python, move on to Bash and PowerShell, and finish with Go. It has nine modules, which HTB estimates at about 22 hours in total.
+I already know Python, and I'm working through this path to apply code to defensive (blue team) security work. The path covers four languages: Python, Bash, PowerShell and Go. I started with Python, and next come its blue team module, Bash, PowerShell and Go. It has nine modules, which HTB estimates at about 22 hours in total.
 
 ## What I aim to learn
 
 By the end of the path, I aim to be able to:
 
-- write scripts in Python, Bash, PowerShell and Go
+- apply my Python to security tasks, and write scripts in Bash, PowerShell and Go
 - automate repetitive security tasks
 - analyse logs and system data on Linux and Windows
 - build small tools that help with detection and investigation
@@ -37,7 +37,7 @@ Each module has its own folder containing:
 
 - `README.md`: my notes
 - `scripts/`: code I wrote, where a module has any
-- `images/`: screenshots of my own work
+- `images/`: the banner and any screenshots of my own work
 
 ## Responsible use
 
