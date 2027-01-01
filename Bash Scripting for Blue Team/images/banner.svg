@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Bash Scripting for Blue Team</title>
+  <desc id="d">Script it, automate it, defend it. A terminal window with a shield beside the title.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#0d1c33"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7fa7c9" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="14" fill="url(#grid)"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="800" font-size="60">
+    <text x="70" y="116" fill="#ffffff">BASH SCRIPTING</text>
+    <text x="70" y="186" fill="#5a9fd6">FOR BLUE TEAM</text>
+  </g>
+  <text x="74" y="236" font-family="Consolas, Menlo, monospace" font-size="20" fill="#9fb0c3">script it · automate it · defend it</text>
+
+  <g transform="translate(800 52)">
+    <rect width="330" height="190" rx="12" fill="#081020" stroke="#2c4866" stroke-width="1.5"/>
+    <path d="M0 38H330" stroke="#2c4866"/>
+    <circle cx="20" cy="19" r="5" fill="#ff5f57"/><circle cx="38" cy="19" r="5" fill="#ffd43b"/><circle cx="56" cy="19" r="5" fill="#5a9fd6"/>
+    <g font-family="Consolas, Menlo, monospace" font-size="17" fill="#c9d7e3">
+      <text x="22" y="74"><tspan fill="#ffd43b">$</tspan> ./analyze.sh</text>
+      <text x="22" y="106" fill="#7f93a8">[*] checking logs...</text>
+      <text x="22" y="136"><tspan fill="#ffd43b">[!]</tspan> alert found</text>
+      <text x="22" y="166" fill="#ffd43b">$</text>
+      <rect x="40" y="152" width="9" height="17" fill="#ffd43b"/>
+    </g>
+    <g transform="translate(270 122)">
+      <path d="M44 0L88 16V52C88 78 71 96 44 106C17 96 0 78 0 52V16Z" fill="#0d1c33" stroke="#5a9fd6" stroke-width="4"/>
+      <path d="M26 52L39 65L64 39" fill="none" stroke="#ffd43b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

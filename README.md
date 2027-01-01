@@ -1,28 +1,33 @@
-# Programming for Cybersecurity
-
 <p align="center">
-  <img src="images/banner.svg" alt="Programming for Cybersecurity: Python, Bash, PowerShell and Go" width="100%">
+  <img src="images/banner.svg" alt="Programming for Cybersecurity: script it, automate it, defend it" width="100%">
 </p>
 
-This is where I track my progress, scripts and notes as I work through the *Programming for Cybersecurity* modules on HTB Academy.
+This is where I track my progress, scripts and notes as I work through the *Programming for Cybersecurity* path on HTB Academy.
 
 ## About the path
 
-Nine modules covering four languages: Python, Bash, PowerShell and Go, with a focus on defensive (blue team) work. HTB estimates about 22 hours in total.
+I'm learning how to use code for defensive (blue team) security work. The path covers four languages: Python, Bash, PowerShell and Go. I start with Python, move on to Bash and PowerShell, and finish with Go. It has nine modules, which HTB estimates at about 22 hours in total.
+
+## What I aim to learn
+
+By the end of the path, I aim to be able to:
+
+- write scripts in Python, Bash, PowerShell and Go
+- automate repetitive security tasks
+- analyse logs and system data on Linux and Windows
+- build small tools that help with detection and investigation
 
 ## My progress
 
-| Status | Module | Type | Difficulty | Time |
-|---|---|---|---|---|
-| Not started | [Introduction to Python](Introduction%20to%20Python/README.md) | General | Medium | 3h |
-| Not started | [Python for Blue Team](Python%20for%20Blue%20Team/README.md) | Defensive | Hard | 2h |
-| Not started | [Introduction to Bash Scripting (LetsDefend)](Introduction%20to%20Bash%20Scripting/README.md) | General | Medium | 1h |
-| Not started | [Advanced Bash Scripting](Advanced%20Bash%20Scripting/README.md) | General | Hard | 3h |
-| Not started | [Bash Scripting for Blue Team](Bash%20Scripting%20for%20Blue%20Team/README.md) | Defensive | Hard | 3h |
-| Not started | [Introduction to PowerShell](Introduction%20to%20PowerShell/README.md) | General | Easy | 2h |
-| Not started | [PowerShell for Analysis](PowerShell%20for%20Analysis/README.md) | Defensive | Hard | 3h |
-| Not started | [Advanced PowerShell for Blue Team](Advanced%20PowerShell%20for%20Blue%20Team/README.md) | Defensive | Hard | 3h |
-| Not started | [Go for Cybersecurity](Go%20for%20Cybersecurity/README.md) | Defensive | Medium | 2h |
+- [ ] [Introduction to Python](Introduction%20to%20Python/README.md)
+- [ ] [Python for Blue Team](Python%20for%20Blue%20Team/README.md)
+- [ ] [Introduction to Bash Scripting (LetsDefend)](Introduction%20to%20Bash%20Scripting/README.md)
+- [ ] [Advanced Bash Scripting](Advanced%20Bash%20Scripting/README.md)
+- [ ] [Bash Scripting for Blue Team](Bash%20Scripting%20for%20Blue%20Team/README.md)
+- [ ] [Introduction to PowerShell](Introduction%20to%20PowerShell/README.md)
+- [ ] [PowerShell for Analysis](PowerShell%20for%20Analysis/README.md)
+- [ ] [Advanced PowerShell for Blue Team](Advanced%20PowerShell%20for%20Blue%20Team/README.md)
+- [ ] [Go for Cybersecurity](Go%20for%20Cybersecurity/README.md)
 
 ## How this repo is organised
 

@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Go builds
+*.exe
+
+# Secrets and local data
+.env
+*.key
+*.pem
+*.ovpn
+*.log
+*.pcap
