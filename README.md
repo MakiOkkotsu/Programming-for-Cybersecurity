@@ -19,7 +19,9 @@ By the end of the path, I aim to be able to:
 
 ## My progress
 
-- [ ] [Introduction to Python](Introduction%20to%20Python/README.md)
+I've completed 1 of 9 modules. I finished Introduction to Python and passed its end-of-module test. Next up is Python for Blue Team.
+
+- [x] [Introduction to Python](Introduction%20to%20Python/README.md)
 - [ ] [Python for Blue Team](Python%20for%20Blue%20Team/README.md)
 - [ ] [Introduction to Bash Scripting (LetsDefend)](Introduction%20to%20Bash%20Scripting/README.md)
 - [ ] [Advanced Bash Scripting](Advanced%20Bash%20Scripting/README.md)
@@ -34,7 +36,7 @@ By the end of the path, I aim to be able to:
 Each module has its own folder containing:
 
 - `README.md`: my notes
-- `scripts/`: code I wrote
+- `scripts/`: code I wrote, where a module has any
 - `images/`: screenshots of my own work
 
 ## Responsible use
